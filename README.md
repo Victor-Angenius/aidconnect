@@ -1,3 +1,7 @@
+### 📂 Project Documentation & Prototypes
+Feel free to explore the full system design and analysis assets:
+* **Direct Link:** 📄 [View All Documentation Files](./documentation-aidconnect)
+
 # AidConnect (React + PHP backend)
 
 Simple prototype matching the provided flowchart.  
@@ -21,6 +25,3 @@ This package includes:
 - `sql/create_tables.sql` — SQL to create required tables
 
 Note: This is a prototype to match the flowchart. Map display uses a placeholder. Replace with Google Maps/Leaflet integration as needed.
-
-**Note #2**: Comprehensive project insights—including the database script, system flowcharts, QA testing logs, and interface prototypes—are available inside the `documentation-aidconnect` folder.
-

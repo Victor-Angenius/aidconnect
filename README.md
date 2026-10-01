@@ -21,3 +21,6 @@ This package includes:
 - `sql/create_tables.sql` — SQL to create required tables
 
 Note: This is a prototype to match the flowchart. Map display uses a placeholder. Replace with Google Maps/Leaflet integration as needed.
+
+**Note #2**: Comprehensive project insights—including the database script, system flowcharts, QA testing logs, and interface prototypes—are available inside the `documentation-aidconnect` folder.
+

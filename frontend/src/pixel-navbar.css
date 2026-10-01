@@ -1,0 +1,66 @@
+/* ===== NAVBAR PASTEL PIXEL FANTASY ===== */
+.pixel-navbar {
+  background: linear-gradient(90deg, #ffe4fa, #f6d5ff, #e8e6ff);
+  border-bottom: 6px solid #c9b5ff;
+  image-rendering: pixelated;
+  padding: 10px 0;
+  box-shadow: 
+    0 0 0 4px #ffffff,
+    0 0 0 8px #e4c8ff,
+    0 8px 0 8px #b79cff;
+  animation: pixelFade 0.4s ease;
+}
+
+/* Brand */
+.pixel-brand {
+  font-family: "Press Start 2P", cursive;
+  color: #5d3ea8 !important;
+  font-size: 18px;
+  text-shadow: 2px 2px 0 #ffffff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pixel-brand:hover {
+  transform: scale(1.08);
+}
+
+/* NAV LINK */
+.pixel-link {
+  font-family: "Press Start 2P", cursive;
+  color: #6c4ad2 !important;
+  padding: 8px 14px !important;
+  margin: 0 6px;
+  border: 3px solid #bfa2ff;
+  border-radius: 0;
+  background: #fff7ff;
+  text-shadow: 1px 1px 0 #ffffff;
+  box-shadow: 0 4px 0 #b895ff;
+  image-rendering: pixelated;
+
+  transition: all 0.15s ease;
+}
+
+.pixel-link:hover {
+  background: #e9d4ff;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 0 #a47bf6;
+}
+
+.pixel-link:active {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 #a47bf6;
+  background: #d2beff;
+}
+
+/* NAV CONTAINER */
+.pixel-nav {
+  display: flex;
+  gap: 8px;
+}
+
+/* Fade In Animation */
+@keyframes pixelFade {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

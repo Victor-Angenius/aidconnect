@@ -1,7 +1,3 @@
-### 📂 Project Documentation & Prototypes
-Feel free to explore the full system design and analysis assets:
-* **Direct Link:** 📄 [View All Documentation Files](./documentation-aidconnect)
-
 # AidConnect (React + PHP backend)
 
 Simple prototype matching the provided flowchart.  
